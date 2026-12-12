@@ -12,6 +12,8 @@ ur0:tai/pso2_psn_bypass.suprx
 4. Reboot
 5. Open PSO2 and the game should jump to the server list without touching PSN servers.
 
+## v2 changelog:
+- PSVita consoles with a local account that has never connected to the PSN now works.
 
 # How to compile
 

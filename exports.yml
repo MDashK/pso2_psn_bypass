@@ -1,7 +1,7 @@
 version: 1
 
 modules:
-  netcheck_bypass:
+  pso2_psn_bypass:
     main:
       start: module_start
       stop: module_stop
